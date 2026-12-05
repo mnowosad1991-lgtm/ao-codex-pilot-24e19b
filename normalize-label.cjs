@@ -1,7 +1,8 @@
 "use strict";
 
 function normalizeLabel(value) {
-  throw new Error("Not implemented");
+  const trimmed = value.trim();
+  return trimmed === "" ? "Untitled" : trimmed;
 }
 
 module.exports = { normalizeLabel };
